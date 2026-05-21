@@ -1,0 +1,36 @@
+/* style.css - Custom styles for Simple Sentiment Analyzer */
+
+body {
+  background-color: #f8f9fa;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+h2 {
+  font-weight: 700;
+  color: #212529;
+}
+
+.card {
+  border: none;
+  border-radius: 12px;
+}
+
+textarea.form-control {
+  resize: vertical;
+  border-radius: 8px;
+}
+
+textarea.form-control:focus {
+  box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.2);
+}
+
+.btn-primary {
+  border-radius: 8px;
+  font-weight: 600;
+  padding: 10px;
+}
+
+#resultSection .badge {
+  border-radius: 8px;
+  letter-spacing: 0.05em;
+}
